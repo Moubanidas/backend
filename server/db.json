@@ -1,0 +1,18 @@
+{
+  "users": [],
+  "messages": [],
+  "rooms": [
+    {
+      "id": "general",
+      "name": "General"
+    },
+    {
+      "id": "random",
+      "name": "Random"
+    },
+    {
+      "id": "projects",
+      "name": "Projects"
+    }
+  ]
+}
